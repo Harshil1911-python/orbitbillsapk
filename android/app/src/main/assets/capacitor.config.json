@@ -1,0 +1,25 @@
+{
+	"appId": "com.techserenia.orbitbills",
+	"appName": "OrbitBills",
+	"webDir": "www",
+	"server": {
+		"url": "https://orbitbillsdemo1.onrender.com",
+		"cleartext": false,
+		"androidScheme": "https",
+		"allowNavigation": [
+			"orbitbillsdemo1.onrender.com",
+			"*.onrender.com"
+		]
+	},
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1500,
+			"backgroundColor": "#ffffff",
+			"androidSplashResourceName": "splash",
+			"showSpinner": false
+		}
+	}
+}
